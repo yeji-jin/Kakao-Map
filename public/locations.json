@@ -1,0 +1,531 @@
+[
+	{
+		"path": "강남A",
+		"zone": ["강남", "강남"],
+		"subway": ["2", "신"],
+		"address": "서초구 서초대로 398",
+		"traffic": "강남역 8번 출구 도보 3분 거리",
+		"position": [37.496633211803584, 127.02511324994842],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "강남B",
+		"zone": ["강남", "강남"],
+		"subway": ["2", "신"],
+		"address": "강남구 강남대로 94길 10",
+		"traffic": "강남역 11, 12번 출구 도보 2분 거리",
+		"position": [37.4992048801734, 127.02823535153043],
+		"option": ["option3"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "강남C",
+		"zone": ["강남", "강남"],
+		"subway": ["2", "신"],
+		"address": "강남구 테헤란로 2길 27",
+		"traffic": "강남역 3번 출구 도보 2분 거리",
+		"position": [37.496492494842684, 127.02968746392129],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "강남D",
+		"zone": ["강남", "논현/학동"],
+		"subway": ["7", "분"],
+		"address": "강남구 학동로45길 3",
+		"traffic": "강남구청역 3번 출구 도보 3분 거리",
+		"position": [37.5165128, 127.0377911],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "강남E",
+		"zone": ["강남", "삼성"],
+		"subway": ["2", "9"],
+		"address": "강남구 테헤란로 87길 36",
+		"position": [37.51031217871623, 127.05849233994448],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+
+	{
+		"path": "강남F",
+		"zone": ["강남", "삼성"],
+		"subway": ["2", "9", "분"],
+		"address": "강남구 테헤란로 501",
+		"traffic": "테헤란로 중심 포스코사거리 위치",
+		"position": [37.507382491435635, 127.05679071532002],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "강남G",
+		"zone": ["강남", "삼성"],
+		"subway": ["2", "9", "분"],
+		"address": "강남구 테헤란로 503",
+		"traffic": "테헤란로 중심 포스코사거리 위치",
+		"position": [37.50749043468862, 127.05715837503597],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "강남H",
+		"zone": ["강남", "삼성"],
+		"subway": ["2", "9"],
+		"address": "강남구 영동대로 106길 11",
+		"traffic": "봉은사역 5번 출구 도보 1분 거리",
+		"position": [37.513576487501545, 127.06208047716912],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "종로A",
+		"zone": ["강북", "종로"],
+		"subway": ["1", "5"],
+		"address": "종로구 청계천로 11",
+		"traffic": "광화문역 5번 출구 도보 2분 거리",
+		"position": [37.56948217647827, 126.97885525050147],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "서초A",
+		"zone": ["강남", "서초/교대"],
+		"subway": ["2", "3"],
+		"address": "서초구 반포대로30길 81",
+		"traffic": "교대역 8번 출구 도보 3분 거리",
+		"position": [37.492855447514316, 127.01294752810203],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "서초B",
+		"zone": ["강남", "서초/교대"],
+		"subway": ["3"],
+		"address": "서초구 남부순환로333길 10",
+		"traffic": "남부터미널역 3번 출구 도보 5분 거리",
+		"position": [37.48315729728324, 127.02040244033701],
+		"option": ["option3"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "서초C",
+		"zone": ["강남", "서초/교대"],
+		"subway": ["3"],
+		"address": "서초구 서초중앙로2길 35",
+		"traffic": "남부터미널역 3번 출구 도보 5분 거리",
+		"position": [37.48419400391738, 127.01918080419064],
+		"option": ["option4"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "서초D",
+		"zone": ["강남", "서초/교대"],
+		"subway": ["3"],
+		"address": "서초구 효령로55길 19",
+		"position": [37.4856655, 127.0142072],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "구로A",
+		"zone": ["강서", "구로"],
+		"subway": ["1"],
+		"address": "구로구 경인로43길 49",
+		"traffic": "아이파크몰 고척점 위치",
+		"position": [37.4991318775075, 126.857590075507],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "구로B",
+		"zone": ["강서", "구로"],
+		"subway": ["2"],
+		"address": "구로구 디지털로 300",
+		"traffic": "구로디지털단지역 3번 출구 도보 5분 거리",
+		"position": [37.48499915113659, 126.89657479728919],
+		"option": ["option3"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "강서A",
+		"zone": ["강서", "강서"],
+		"subway": ["9", "공"],
+		"address": "강서구 마곡중앙로 143 타워B",
+		"position": [37.5635957, 126.8277325],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "강서B",
+		"zone": ["강서", "강서"],
+		"subway": ["5", "9"],
+		"address": "강서구 공항대로 337",
+		"position": [37.558131375601484, 126.845181829026],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "관악A",
+		"zone": ["강서", "관악"],
+		"subway": ["2", "4"],
+		"address": "관악구 남현3길 61",
+		"traffic": "사당역 6번 출구 도보 3분 거리",
+		"position": [37.47535009344666, 126.97983991865576],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "용산A",
+		"zone": ["강북", "용산"],
+		"subway": ["1", "4", "경", "공"],
+		"address": "용산구 한강대로 366",
+		"traffic": "서울역 12번 출구 도보 2분 거리",
+		"position": [37.55106005681541, 126.97280603629854],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "용산B",
+		"zone": ["강북", "용산"],
+		"subway": ["6"],
+		"address": "용산구 이태원로 200",
+		"traffic": "이태원역 3번 출구 도보 2분 거리",
+		"position": [37.534426168509654, 126.99616167171976],
+		"option": ["option3"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "용산C",
+		"zone": ["강북", "용산"],
+		"subway": ["1", "4", "경"],
+		"address": "용산구 서빙고로 17",
+		"traffic": "신용산역 2번 출구 도보 3분 거리",
+		"position": [37.52679226588128, 126.9665559280468],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "선릉A",
+		"zone": ["강남", "선릉"],
+		"subway": ["2", "분"],
+		"address": "강남구 테헤란로 242",
+		"traffic": "테헤란로 센터필드 맞은편 위치",
+		"position": [37.502144602584245, 127.04262186905228],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "선릉B",
+		"zone": ["강남", "선릉"],
+		"subway": ["2", "분"],
+		"address": "강남구 선릉로93길 54",
+		"traffic": "선릉역 5번 출구 도보 5분 거리",
+		"position": [37.5042491, 127.0443535],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "선릉C",
+		"zone": ["강남", "선릉"],
+		"subway": ["2", "분"],
+		"address": "강남구 언주로 87길 6",
+		"traffic": "센터필드 교차로 위치",
+		"position": [37.5017632, 127.0425656],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "선릉D",
+		"zone": ["강남", "선릉"],
+		"subway": ["2", "분"],
+		"address": "강남구 테헤란로77길 11-15",
+		"traffic": "선릉역 10번 출구 도보 7분 거리",
+		"position": [37.5067332, 127.0532388],
+		"option": ["option3"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "선릉E",
+		"zone": ["강남", "선릉"],
+		"subway": ["2", "분"],
+		"address": "강남구 선릉로 511",
+		"traffic": "선릉역 7번 출구 도보 1분 거리",
+		"position": [37.5051102, 127.0483181],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "선릉F",
+		"zone": ["강남", "선릉"],
+		"subway": ["9", "분"],
+		"address": "강남구 봉은사로 314",
+		"traffic": "선정릉역 4번 출구 도보 2분",
+		"position": [37.5093150856763, 127.041572611344],
+		"option": ["option4"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "성동A",
+		"zone": ["강동", "성동"],
+		"subway": ["2", "분"],
+		"address": "성동구 왕십리로 125",
+		"traffic": "뚝섬역 1번 출구 도보 3분 거리",
+		"position": [37.54880026988943, 127.04392433698308],
+		"option": ["option4"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "성동B",
+		"zone": ["강동", "성동"],
+		"subway": ["2"],
+		"address": "성동구 아차산로 68",
+		"traffic": "성수역 4번 출구 / 뚝섬역 5번 출구 도보 4분 거리",
+		"position": [37.545544540777875, 127.05164265689343],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "성동C",
+		"zone": ["강동", "성동"],
+		"subway": ["2"],
+		"address": "성동구 성수일로8길 55",
+		"traffic": "성수역 2번 출구 도보 1분 거리",
+		"position": [37.54523363365718, 127.05668928491907],
+		"option": ["세미나룸"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "논현A",
+		"zone": ["강남", "논현/학동"],
+		"subway": ["9", "신"],
+		"address": "강남구 강남대로 464",
+		"traffic": "신논현역 5, 6번 출구 도보 0분 거리",
+		"position": [37.50373760921826, 127.0252796175009],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "논현B",
+		"zone": ["강남", "논현/학동"],
+		"subway": ["7", "9", "신"],
+		"address": "강남구 강남대로 484",
+		"traffic": "신논현역 3번 출구 도보 2분 거리",
+		"position": [37.50562541020106, 127.02435284958992],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "신사A",
+		"zone": ["강남", "신사"],
+		"subway": ["3", "신"],
+		"address": "강남구 도산대로 145",
+		"traffic": "신사역 8번 출구 도보 5분 거리",
+		"position": [37.51850977141141, 127.02435138029375],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "신사B",
+		"zone": ["강남", "신사"],
+		"subway": ["3"],
+		"address": "강남구 논현로152길 15",
+		"traffic": "압구정역 3번 출구 도보 8분 거리",
+		"position": [37.5213026, 127.0294468],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "영등포A",
+		"zone": ["강서", "영등포"],
+		"subway": ["5", "9"],
+		"address": "영등포구 국제금융로2길 17",
+		"traffic": "여의도역 3번 출구 도보 3분 거리",
+		"position": [37.52402801712018, 126.9260043668245],
+		"option": ["option3"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "역삼A",
+		"zone": ["강남", "역삼"],
+		"subway": ["2"],
+		"address": "강남구 역삼로 17길 51",
+		"traffic": "역삼역 3번 출구 도보 5분 거리 ",
+		"position": [37.497945757681514, 127.03635166232984],
+		"option": ["option3"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "역삼B",
+		"zone": ["강남", "역삼"],
+		"subway": ["2"],
+		"address": "강남구 테헤란로 146",
+		"traffic": "역삼역 3번 출구 도보 0분 거리",
+		"position": [37.50002734907392, 127.03547339933675],
+		"option": ["option4"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "역삼C",
+		"zone": ["강남", "역삼"],
+		"subway": ["2"],
+		"address": "강남구 테헤란로 151",
+		"traffic": "역삼역 5번 출구 도보 0분 거리 ",
+		"position": [37.5009535, 127.0361629],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "역삼D",
+		"zone": ["강남", "역삼"],
+		"subway": ["2", "9"],
+		"address": "강남구 테헤란로 25길 46",
+		"traffic": "역삼역 6번 출구 도보 5분 거리 ",
+		"position": [37.50350542033926, 127.03483888601076],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "영등포B",
+		"zone": ["강서", "영등포"],
+		"subway": ["1", "2", "5"],
+		"address": "영등포구 영중로15 타임스퀘어 20층",
+		"traffic": "영등포역 6번 출구 도보 3분 거리",
+		"position": [37.51710070928166, 126.90304312756354],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "중구A",
+		"zone": ["강북", "중구"],
+		"subway": ["1", "2"],
+		"address": "중구 남대문로9길 24",
+		"traffic": "을지로입구역 1-1번 출구 도보 2분 거리",
+		"position": [37.56711069196481, 126.98113671952846],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "중구B",
+		"zone": ["강북", "중구"],
+		"subway": ["1", "2"],
+		"address": "중구 서소문로 89-20",
+		"traffic": "시청역 10번 출구 도보 4분 거리",
+		"position": [37.5632345671721, 126.97188198243761],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "중구C",
+		"zone": ["강북", "중구"],
+		"subway": ["1", "2"],
+		"address": "중구 남대문로7길 16",
+		"traffic": "을지로입구역 7번 출구 도보 3분 거리",
+		"position": [37.5641193932359, 126.98118840770124],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "중구D",
+		"zone": ["강북", "중구"],
+		"subway": ["2", "3"],
+		"address": "중구 청계천로 100",
+		"traffic": "을지로3가역 1번 출구 도보 3분 거리",
+		"position": [37.56751480058397, 126.98815732741228],
+		"option": ["option4"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "중구E",
+		"zone": ["강북", "중구"],
+		"subway": ["2", "3"],
+		"address": "중구 삼일대로 343",
+		"traffic": "을지로3가역 12번 출구 도보 3분 거리",
+		"position": [37.565092, 126.9870157],
+		"option": ["option4"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "중구F",
+		"zone": ["강북", "중구"],
+		"subway": ["3", "4"],
+		"address": "중구 퇴계로30길 14",
+		"traffic": "충무로역 4번 출구 도보 1분 거리",
+		"position": [37.56033, 126.99191],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "성남A",
+		"zone": ["강동", "성남"],
+		"subway": ["신", "경강"],
+		"address": "경기 성남 분당구 대왕판교로 660",
+		"traffic": "판교 테크노 2 사거리 위치",
+		"position": [37.40098733837731, 127.10732749464195],
+		"option": ["option3"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "학동A",
+		"zone": ["강남", "논현/학동"],
+		"subway": ["7"],
+		"address": "강남구 언주로125길 4",
+		"traffic": "학동역 1번 출구 도보 5분",
+
+		"position": [37.51339459245676, 127.03438258675403],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "학동B",
+		"zone": ["강남", "논현/학동"],
+		"subway": ["7", "9"],
+		"address": "강남구 언주로 622",
+		"traffic": "학동역 1번 출구 도보 9분 거리",
+
+		"position": [37.5120413, 127.0361464],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "마포A",
+		"zone": ["강북", "마포"],
+		"subway": ["2", "경", "공"],
+		"address": "마포구 양화로 161",
+		"traffic": "홍대입구역 2번 출구 도보 0분 거리",
+		"position": [37.55693081340318, 126.92331787649292],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "마포B",
+		"zone": ["강북", "마포"],
+		"subway": ["2", "경", "공"],
+		"address": "마포구 와우산로23길 20",
+		"traffic": "홍대입구역 9번 출구 도보 4분 거리",
+		"position": [37.55389284048118, 126.9243112354581],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "마포C",
+		"zone": ["강북", "마포"],
+		"subway": ["2", "경", "공"],
+		"address": "마포구 와우산로 125",
+		"traffic": "홍대입구역 7번 출구 도보 9분 거리",
+		"position": [37.553593012556306, 126.92750860616349],
+		"option": ["option1"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	},
+	{
+		"path": "마포D",
+		"zone": ["강북", "마포"],
+		"subway": ["2", "6"],
+		"address": "마포구 양화로 81",
+		"traffic": "합정역 2번 출구 도보 1분 거리",
+		"position": [37.552015891092445, 126.91669691767723],
+		"option": ["option2"],
+		"thumb": "https://picsum.photos/id/237/300/180"
+	}
+]

@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@theme {
+	--color-brand: #1da1f2;
+	--color-primary: #ff0;
+	/*800이상 Pc*/
+	--breakpoint-pc: 800px;
+}
+.heading1 {
+	@apply text-[32px] leading-[150%] font-semibold;
+}
+:root {
+	--background: #fff;
+	--foreground: #222;
+}
+@media (prefers-color-scheme: dark) {
+	:root {
+		--background: #222;
+		--foreground: #fff;
+	}
+}
+* {
+	box-sizing: border-box;
+	/* padding: 0;
+	margin: 0; */
+}
+/* html {
+	font-size: 62.5%;
+	font-size: 10px;
+} */
+body {
+	color: var(--foreground);
+	background: var(--background);
+	line-height: 1.6;
+	font-family: "Noto Sans KR", "Inter", sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+html,
+body {
+	max-width: 100vw;
+	overflow-x: hidden;
+}
+a {
+	color: inherit;
+	text-decoration: none;
+}
+button {
+	background: transparent;
+	border: 0;
+	cursor: pointer;
+}
+ul,
+li {
+	list-style: none;
+}
+
+@media (prefers-color-scheme: dark) {
+	html {
+		color-scheme: dark;
+	}
+}
+/* @media (max-width: 800px) {
+	html {
+		font-size: 12px;
+		font-size: 80%;
+	}
+} */

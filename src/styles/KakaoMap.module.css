@@ -1,0 +1,60 @@
+.marker {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #424242;
+  background-color: #fff;
+  box-shadow: 0.2rem 0.2rem 0.6rem 0 rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  border-radius: 4px;
+}
+.marker::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  border-style: solid;
+  border-width: 8px 4px 0px 4px;
+  border-color: #fff transparent transparent transparent;
+}
+.marker_active {
+  background-color: #424242;
+  color: #fff;
+}
+.marker_active::after {
+  border-color: #424242 transparent transparent transparent;
+}
+.controller {
+  overflow: hidden;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+  border: 1px solid #dbd8d8;
+  border-radius: 8px;
+}
+.controller button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  background-color: #fff;
+}
+.controller button + button {
+  border-top: 1px solid #dbd8d8;
+}
+@media (max-width: 800px) {
+  .controller {
+    top: 84px;
+  }
+  .controller button {
+    width: 32px;
+    height: 32px;
+  }
+}

@@ -1,0 +1,46 @@
+.subway {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 6px 0 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 12px;
+  background-color: red;
+  color: #fff;
+}
+.line1 {
+  background-color: rgb(61, 61, 189);
+}
+.line2 {
+  background-color: rgb(40, 174, 40);
+}
+.line3 {
+  background-color: rgb(245, 190, 50);
+}
+.line4 {
+  background-color: rgb(82, 194, 231);
+}
+.line5 {
+  background-color: rgb(101, 50, 221);
+}
+.line6 {
+  background-color: rgb(201, 148, 14);
+}
+.line7 {
+  background-color: rgb(56, 142, 95);
+}
+.line8 {
+  background-color: rgb(146, 54, 85);
+}
+.line9 {
+  background-color: rgb(218, 204, 103);
+}
+.line_shin {
+  background-color: rgb(245, 50, 50);
+}
+.line_bun {
+  background-color: rgb(251, 226, 32);
+  color: #000;
+}
