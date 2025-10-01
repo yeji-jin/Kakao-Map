@@ -4,13 +4,14 @@ import style from "@/styles/MapDetail.module.css";
 import { IoClose } from "react-icons/io5";
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 import Image from "next/image";
+import { useBranchStore } from "@/store/branchStore";
 
 interface MapDetailProps {
 	isNavOpen: boolean;
 	setIsNavOpen: Dispatch<SetStateAction<boolean>>;
 }
 export default function MapDetail({ isNavOpen, setIsNavOpen }: MapDetailProps) {
-	const { setSelectedBranch, selectedBranch } = useBranch();
+	const { selectedBranch, setSelectedBranch } = useBranchStore();
 	const [show, setShow] = useState(false);
 	if (!selectedBranch) return;
 

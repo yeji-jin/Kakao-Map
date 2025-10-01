@@ -25,7 +25,7 @@ export default function BranchList({
 	branches,
 	onClickBranch,
 }: BranchListProps) {
-	return (
+	return branches.length > 0 ? (
 		<ul>
 			{branches.map((branch) => (
 				<li key={branch.path} onClick={() => onClickBranch(branch)}>
@@ -60,5 +60,7 @@ export default function BranchList({
 				</li>
 			))}
 		</ul>
+	) : (
+		<p className="p-[16px]">검색결과가 없습니다.</p>
 	);
 }

@@ -1,13 +1,12 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { IBranch } from "@/types/type";
 import Script from "next/script";
-import { CustomOverlayMap, Map, useKakaoLoader } from "react-kakao-maps-sdk";
-import { useBranch } from "@/context/BranchContext";
+import { CustomOverlayMap, Map } from "react-kakao-maps-sdk";
 import style from "@/styles/KakaoMap.module.css";
-import { useFilteredBranches } from "@/context/FilteredBranchesContext";
 import { TiMinus, TiPlus } from "react-icons/ti";
 import { RiResetLeftFill } from "react-icons/ri";
 import { useRouter } from "next/router";
+import { useBranchStore } from "@/store/branchStore";
 
 const KAKAO_SDK_URL = `//dapi.kakao.com/v2/maps/sdk.js?appkey=${process.env.NEXT_PUBLIC_KAKAO_APP_JS_KEY}&autoload=false`;
 
@@ -19,9 +18,20 @@ const KakaoMap = ({ onMapCreate }: MapProps) => {
 	const mapRef = useRef<kakao.maps.Map | null>(null);
 	const router = useRouter();
 	const [mapCreated, setMapCreated] = useState(false);
-	const { branches, selectedBranch, setSelectedBranch } = useBranch();
+	const {
+		branches,
+		selectedBranch,
+		searchQuery,
+		filter,
+		setSelectedBranch,
+		resetFilters,
+	} = useBranchStore();
 	const mapCenter = { lat: 37.496492494842684, lng: 127.02968746392129 };
-	const filteredBranches = useFilteredBranches();
+
+	const filteredBranches = useMemo(() => {
+		return useBranchStore.getState().getFilteredBranches();
+	}, [branches, searchQuery, filter]);
+
 	const displayBranches =
 		filteredBranches && filteredBranches.length > 0
 			? filteredBranches
@@ -41,12 +51,13 @@ const KakaoMap = ({ onMapCreate }: MapProps) => {
 		mapRef.current && mapRef.current.setLevel(mapRef.current.getLevel() + 1);
 	const resetMap = () => {
 		setSelectedBranch(null);
+		resetFilters();
 		fitBounds();
 	};
 	const fitBounds = () => {
 		if (!mapRef.current) return;
 		const bounds = new kakao.maps.LatLngBounds();
-		branches.forEach((branch) => {
+		displayBranches.forEach((branch) => {
 			bounds.extend(
 				new kakao.maps.LatLng(branch.position[0], branch.position[1]),
 			);
@@ -62,7 +73,7 @@ const KakaoMap = ({ onMapCreate }: MapProps) => {
 	useEffect(() => {
 		if (!mapRef.current) return;
 		setTimeout(() => fitBounds(), 10);
-	}, []);
+	}, [displayBranches]);
 
 	return (
 		<>

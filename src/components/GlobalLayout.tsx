@@ -1,12 +1,9 @@
 "use client";
 
-import { useBranch } from "@/context/BranchContext";
 import style from "@/styles/GlobalLayout.module.css";
 import { IBranch } from "@/types/type";
-import { ReactNode, useState } from "react";
+import { ReactNode, useEffect, useMemo, useState } from "react";
 import MapDetail from "./MapDetail";
-import { useMobile } from "@/context/MobileContext";
-import { FilteredBranchesProvider } from "@/context/FilteredBranchesContext";
 import {
 	IoIosArrowBack,
 	IoIosArrowDown,
@@ -16,26 +13,45 @@ import {
 import SearchInput from "./SearchBar";
 import Filter from "./Filter";
 import BranchList from "./BranchList";
+import { useDetectMobile } from "@/hooks/useDetectMobile";
+import { useMobileStore } from "@/store/useMobileStore";
+import { useBranchStore } from "@/store/branchStore";
 
 export default function GlobalLayout({ children }: { children: ReactNode }) {
-	const { branches, selectedBranch, setSelectedBranch } = useBranch();
-	const isMobile = useMobile();
+	const {
+		branches,
+		selectedBranch,
+		searchQuery,
+		filter,
+		setSelectedBranch,
+		fetchBranches,
+		setSearchQuery,
+		setFilter,
+	} = useBranchStore();
+
+	useDetectMobile();
+	const isMobile = useMobileStore((state) => state.isMobile);
 	const [isNavOpen, setIsNavOpen] = useState(true);
-	const [searchQuery, setSearchQuery] = useState("");
-	const [filter, setFilter] = useState<string | null>(null);
 	const onClickNav = () => setIsNavOpen(!isNavOpen);
 	const onClickBranch = (branch: IBranch) => setSelectedBranch(branch);
 	const filterOption = ["option1", "option2", "option3", "option4"];
 	const onClickFilter = (option: string) => {
 		filter === option ? setFilter(null) : setFilter(option);
 	};
-	const filteredBranches = branches.filter(
-		(branch) =>
-			// 검색어 조건
-			(searchQuery === "" || branch.path.includes(searchQuery)) &&
-			// 필터 선택 조건
-			(filter === null || branch.option?.includes(filter)),
-	);
+
+	const filteredBranches = useMemo(() => {
+		return useBranchStore.getState().getFilteredBranches();
+	}, [branches, searchQuery, filter]);
+
+	const getDisplayBranches = () => {
+		if (filteredBranches.length > 0) return filteredBranches;
+		if (searchQuery !== "") return []; // 검색어는 있지만 결과 없음
+		return branches; // 검색어 없음 -> 전체
+	};
+
+	useEffect(() => {
+		fetchBranches();
+	}, []);
 
 	return (
 		<div className={style.container}>
@@ -63,26 +79,18 @@ export default function GlobalLayout({ children }: { children: ReactNode }) {
 						}}
 					>
 						{/* trigger btn */}
-						{!selectedBranch && (
-							<button className={style.button} onClick={onClickNav}>
-								{isNavOpen ? (
-									<IoIosArrowDown size={20} />
-								) : (
-									<IoIosArrowUp size={20} />
-								)}
-							</button>
-						)}
+						<button className={style.button} onClick={onClickNav}>
+							{isNavOpen ? (
+								<IoIosArrowDown size={20} />
+							) : (
+								<IoIosArrowUp size={20} />
+							)}
+						</button>
 						<h3 className={style.branch_num}>
-							총{" "}
-							{filteredBranches.length > 0
-								? filteredBranches.length
-								: branches.length}{" "}
-							개 지점
+							총 {getDisplayBranches().length} 개 지점
 						</h3>
 						<BranchList
-							branches={
-								filteredBranches.length > 0 ? filteredBranches : branches
-							}
+							branches={getDisplayBranches()}
 							onClickBranch={onClickBranch}
 						/>
 					</section>
@@ -99,16 +107,10 @@ export default function GlobalLayout({ children }: { children: ReactNode }) {
 					{/* list */}
 					<section className={style.list_container}>
 						<h3 className={style.branch_num}>
-							총{" "}
-							{filteredBranches.length > 0
-								? filteredBranches.length
-								: branches.length}{" "}
-							개 지점
+							총 {getDisplayBranches().length} 개 지점
 						</h3>
 						<BranchList
-							branches={
-								filteredBranches.length > 0 ? filteredBranches : branches
-							}
+							branches={getDisplayBranches()}
 							onClickBranch={onClickBranch}
 						/>
 					</section>
@@ -137,9 +139,9 @@ export default function GlobalLayout({ children }: { children: ReactNode }) {
 			)}
 			{/* Map */}
 			<main className={style.main}>
-				<FilteredBranchesProvider value={filteredBranches}>
-					{children}
-				</FilteredBranchesProvider>
+				{children}
+				{/* <FilteredBranchesProvider value={filteredBranches}>
+				</FilteredBranchesProvider> */}
 			</main>
 		</div>
 	);

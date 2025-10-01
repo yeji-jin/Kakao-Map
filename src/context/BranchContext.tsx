@@ -15,7 +15,6 @@ export function BranchProvider({ children }: { children: React.ReactNode }) {
 
 	useEffect(() => {
 		fetch("/locations.json")
-			// fetch("/mock.json")
 			.then((res) => res.json())
 			.then((data) => setBranches(data));
 	}, []);
